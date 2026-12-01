@@ -47,7 +47,7 @@ library
 
   build-depends:
     array ^>=0.5,
-    megaparsec ^>=9.8.3,
+    megaparsec >=9.7 && <9.9,
 
   build-tool-depends: alex:alex ^>=3.5
 
